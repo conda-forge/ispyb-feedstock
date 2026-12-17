@@ -1,5 +1,5 @@
 {% set name = "ispyb" %}
-{% set version = "12.1.1" %}
+{% set version = "13.0.0" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ispyb-{{ version }}.tar.gz
-  sha256: e15d3111a504e19722c071470c346b53cef03c373a61ed8d8d5ce16d825b7ad8
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ispyb-{{ version }}.tar.gz
+  sha256: efef8f45cecaa608cd6dcace6122afffb7b21e50dcca3a4fb3d906f0c92e827a
 
 build:
   number: 0
